@@ -1,0 +1,116 @@
+@media screen and (max-width:600px) {
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0); /* ŞEFFAFLIĞI KALDIRILDI */
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    top: 50px; /* navbar yüksekliğine göre ayarla */
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 9999;
+}  
+}
+@media screen and (max-width: 600px) {
+  .mobile-menu a {
+    font-size: 1.5rem;      /* yazı boyutunu büyüttük */
+    margin: 0;         /* linkler arası dikey boşluk */
+    display: block;         /* dikey hizalama için */
+  }
+}
+@media screen and (max-width:600px) {
+    .center a, .left a{
+        display: none;
+    }
+}
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media screen and (max-width: 600px) {
+.navbar .right {
+    display: none;
+}    
+}
+.mobile-menu.show {
+  display: flex;
+  animation: slideDown 0.3s ease-out;
+}
+@media screen and (max-width: 600px) {
+  .navbar .center {
+    display: none; /* Normal menü gizleniyor */
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  .mobile-menu.show {
+    display: flex;
+  }
+  .navbar{
+    top: 0;
+  }
+}
+/* Anasayfa */
+
+@media screen and (max-width: 600px) {
+  .main .wrapper-main {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* Kutular arası mesafe */
+    margin-top: 1rem;
+  }
+
+  .main .anasayfa-yonlendirme,
+  .main .anasayfa-yazi {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+.main .anasayfa-yonlendirme {
+margin: -4rem auto -14rem auto;
+}
+.anasayfa-yazi p {
+  font-size: 1rem;
+}
+
+
+  .anasayfa-yonlendirme h1 {
+    font-size: 2rem;
+  }
+
+  .anasayfa-yonlendirme button {
+    font-size: 1rem;
+    padding: 10px;
+    width: 100%;
+  }
+
+}
+/* Hizmetlerimiz */
+@media (max-width: 600px) {
+  .hizmetlerimiz-main {
+    max-width: 95%;      /* genişliği küçültür */
+    padding: 15px 22px;  /* iç boşluğu azaltır */
+    font-size: 0.85rem;     /* yazı boyutunu küçültür */
+  }
+
+  .hizmetlerimiz-main h3 {
+    font-size: 1.1rem;   /* başlığı biraz küçültür */
+  }
+}
+@media (max-width: 350px) {
+  .hizmetlerimiz-main {
+    max-width: 95%;      /* genişliği küçültür */
+    padding: 2px 22px;  /* iç boşluğu azaltır */
+    font-size: 0.7rem;     /* yazı boyutunu küçültür */
+  }}

@@ -1,0 +1,69 @@
+@media screen and (max-width: 800px) and (min-width: 601px) {
+  .navbar {
+    top: 0; /* tablete özel yukarı sıfırla */
+  }
+}
+@media screen and (max-width: 800px) and (min-width: 601px) {
+  .main .wrapper-main {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 1rem;
+  }
+@media screen and (max-width: 900px) {
+.center a{
+    font-size: 12px;
+}    
+}
+@media screen and (max-width: 900px) {
+  .navbar .left i {
+    font-size: 0.8rem;
+  }
+}
+@media screen and (max-width: 900px) {
+.navbar .right {
+    display: none;
+}    
+}
+@media screen and (max-width: 900px) {
+.navbar .left {
+    float: left;
+}    
+}
+@media screen and (max-width: 900px) {
+.navbar .center {
+    float: right;
+}    
+}
+/* Anasayfa */
+.main .anasayfa-yonlendirme,
+  .main .anasayfa-yazi {
+    width: 60%;
+    margin: 2px auto 0 auto;
+    padding: 30px;
+    font-size: 1rem;
+    height: auto; /* Sabit yüksekliği kaldır */
+    }
+
+  .anasayfa-yonlendirme h1 {
+    font-size: 1.8rem;
+  }
+
+  .anasayfa-yonlendirme button {
+    font-size: 1.2rem;
+    padding: 12px;
+  }
+}
+/* hizmetlerimiz */
+
+@media (max-width: 800px) {
+  .hizmetlerimiz-main {
+    max-width: 95%;      /* genişliği küçültür */
+    padding: 20px 25px;  /* iç boşluğu azaltır */
+    font-size: 1rem;     /* yazı boyutunu küçültür */
+  }
+
+  .hizmetlerimiz-main h3 {
+    font-size: 1.2rem;   /* başlığı biraz küçültür */
+  }
+}

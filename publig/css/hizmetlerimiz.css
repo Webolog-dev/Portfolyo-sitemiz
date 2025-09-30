@@ -1,0 +1,45 @@
+.page-two-container {
+  display: flex;
+  align-items: flex-start; /* Üste doğru yaklaşır */
+  justify-content: center;
+  min-height: 100vh;
+  padding: 150px 20px 40px; /* Yukarıdan boşluk arttı, aşağı da dengeli */
+  box-sizing: border-box;
+  font-family: "Winky Rough", sans-serif;
+}
+
+.hizmetlerimiz-main {
+  max-width: 900px;
+  width: 100%;
+  background-color: rgb(7, 7, 7);
+  border: 3px solid rgb(81, 194, 238);
+  border-radius: 20px;
+  color: white;
+  padding: 10px 40px; /* iç boşluğu büyüttük */
+  text-align: center;
+
+  font-size: 1rem; /* Paragraf boyutu */
+  line-height: 1.8;
+
+  opacity: 0;
+  transform: translateY(30px);
+  animation: yukariFade 0.6s ease-out forwards;
+  animation-delay: 0.2s;
+}
+
+.hizmetlerimiz-main h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+
+
+@keyframes yukariFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hizmetlerimiz-main ul {
+    list-style: disc;
+}

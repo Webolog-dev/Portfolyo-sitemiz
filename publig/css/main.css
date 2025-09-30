@@ -1,0 +1,107 @@
+body {
+    background-image: url(/publig/img/arkasi-donuk-adam.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 120px; /* Navbar'dan aşağı it */
+}
+
+.main .wrapper-main {
+    width: 100%;
+    display: flex;
+    margin-top: -8rem;
+}
+
+.main .anasayfa-yonlendirme,
+.main .anasayfa-yazi {
+    flex: 6;
+    height: calc(40vh - 80px);
+    text-align: center;
+    align-content: center;
+    justify-items: center;
+    width: 100%;
+    margin-top: 14rem;
+    border-radius: 20px;
+    border: 3px solid rgb(81, 194, 238);
+    font-family: "Winky Rough", sans-serif;
+    font-size: 1.5rem;
+}
+
+.main .anasayfa-yonlendirme {
+    background-color: rgb(7, 7, 7);
+    color: rgb(247, 253, 254);
+    padding: 0 50px;
+    margin: 240px 50px;
+opacity: 0;
+  transform: translateY(30px);
+  animation: yukariFade 0.6s ease-out forwards;
+  animation-delay: 0.2s; /* sırayla gelmeleri için değiştirebilirsin */
+  margin-bottom: 20px;
+  font-family: "Winky Rough", sans-serif;
+  font-size: 1.1rem;
+}
+@keyframes yukariFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.main .anasayfa-yonlendirme button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(180deg);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transform-origin: center;
+    will-change: transform;
+    transition: transform 160ms cubic-bezier(.2,.9,.3,1), box-shadow 160ms;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.12);
+    -webkit-tap-highlight-color: transparent; /* mobilde mavi hilali kaldırır */
+    font-family: "Winky Rough", sans-serif;
+  }
+  .main .anasayfa-yonlendirme button:not(.is-pressed):hover, 
+  .main .anasayfa-yonlendirme button:not(.is-pressed):focus-visible {
+    transform: translateY(-3px) scale(1.06);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.14);
+  }
+.main .anasayfa-yazi {
+    height: calc(40vh - 80px);
+    background-color: rgb(7, 7, 7);
+    color: rgb(247, 253, 254);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin: 240px 50px;
+    overflow: hidden;
+    opacity: 0;
+  transform: translateY(30px);
+  animation: yukariFadeTwo 0.6s ease-out forwards;
+  animation-delay: 0.4s; /* sırayla gelmeleri için değiştirebilirsin */
+  margin-bottom: 20px;
+  font-size: clamp(0.7rem, 2vw, 1.2rem); /* Yazı otomatik küçülür */
+   line-height: 1.4;
+}
+@keyframes yukariFadeTwo {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }}
+.anasayfa-yonlendirme button{
+    background-color: rgb(81, 194, 238);
+    color: rgb(247, 253, 254);
+    margin-top: 40px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    padding: 3px;
+}
